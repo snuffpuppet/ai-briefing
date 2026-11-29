@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T09:50:24.549590+00:00",
+  "generated_at": "2026-11-29T18:30:13.243865+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 6,
+  "item_count": 2,
   "items": [
     {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -19,38 +19,6 @@
       "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
       "published": "2026-11-28T14:00:01+00:00",
       "summary": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Thinking...Would you like a more scenic route?II. Odysseus tries again:Tell me what lies beyond the known world.The oracle offers twelve sources,three maps, two warnings,and one confident islandthat has never existed.Odysseus mutters to himself:Oh Muse, yet againthe oracle is hallucinating...The oracle continues:Look, I know a special place"
-    },
-    {
-      "title": "datasette-charts-pie 0.1a0",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "published": "2026-11-28T06:28:23+00:00",
-      "summary": "Release: datasette-charts-pie 0.1a0\n        I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\n\n  \n  \n  \n  \n\n\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\n    \n    \n        Tags: datasette-charts, datasette, visualization"
-    },
-    {
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "published": "2026-11-28T03:45:59+00:00",
-      "summary": "November 27, 2026 — How frontier labs buy training data."
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "published": "2026-11-27T23:57:17+00:00",
-      "summary": "Release: datasette-charts 0.4a0\n        The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.\nI've also added a website for the plugin, at charts.datas"
-    },
-    {
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-      "published": "2026-11-27T22:19:18+00:00",
-      "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger..."
     }
   ]
 }
