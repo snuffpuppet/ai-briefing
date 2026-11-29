@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T01:51:30.412550+00:00",
+  "generated_at": "2026-11-29T09:50:24.549590+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 7,
+  "item_count": 6,
   "items": [
     {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -51,14 +51,6 @@
       "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
       "published": "2026-11-27T22:19:18+00:00",
       "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger..."
-    },
-    {
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "published": "2026-11-27T14:00:01+00:00",
-      "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context.Dinesh RaiEmployer: Boston Children’s HospitalOccupat"
     }
   ]
 }
