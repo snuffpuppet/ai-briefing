@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-11-30T01:05:08.645932+00:00",
+  "generated_at": "2026-11-30T11:01:19.009214+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 4,
+  "item_count": 3,
   "items": [
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;"
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "source": "Simon Willison's Weblog",
@@ -19,22 +27,6 @@
       "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "published": "2026-11-29T22:28:22+00:00",
       "summary": "Release: sqlite-utils 4.2.2\n        A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n    \n    \n        Tags: sqlite-utils, sqlite"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published": "2026-11-28T17:45:40+00:00",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them withou"
-    },
-    {
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "published": "2026-11-28T14:00:01+00:00",
-      "summary": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Thinking...Would you like a more scenic route?II. Odysseus tries again:Tell me what lies beyond the known world.The oracle offers twelve sources,three maps, two warnings,and one confident islandthat has never existed.Odysseus mutters to himself:Oh Muse, yet againthe oracle is hallucinating...The oracle continues:Look, I know a special place"
     }
   ]
 }
