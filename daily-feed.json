@@ -1,9 +1,169 @@
 {
-  "generated_at": "2026-11-30T11:01:19.009214+00:00",
+  "generated_at": "2026-12-01T00:59:55.929037+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 3,
+  "item_count": 26,
   "items": [
+    {
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "published": "2026-11-30T22:19:21+00:00",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\""
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "2026-11-30T22:15:02+00:00",
+      "summary": ""
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "published": "2026-11-30T22:07:30+00:00",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain."
+    },
+    {
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "published": "2026-11-30T22:02:40+00:00",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree."
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "published": "2026-11-30T20:13:36+00:00",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+    },
+    {
+      "title": "Week Progress",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "published": "2026-11-30T19:57:27+00:00",
+      "summary": "Tool: Week Progress\n        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.\n\n    \n    \n        Tags: anthropic, tools"
+    },
+    {
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "published": "2026-11-30T18:51:36+00:00",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky..."
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "published": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;"
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "published": "2026-11-30T17:22:08+00:00",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+    },
+    {
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "source": "Netflix TechBlog - Medium",
+      "feed_url": "https://netflixtechblog.com/feed",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "published": "2026-11-30T17:01:05+00:00",
+      "summary": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finishi"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "published": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published": "2026-11-30T16:17:39+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published": "2026-11-30T15:10:01+00:00",
+      "summary": ""
+    },
+    {
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/canva/",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs."
+    },
+    {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "published": "2026-11-30T14:40:03+00:00",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
+    },
+    {
+      "title": "My recent talks on the state of post-training & open models",
+      "source": "Interconnects AI",
+      "feed_url": "https://www.interconnects.ai/feed",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "published": "2026-11-30T14:15:28+00:00",
+      "summary": "Some things I&#8217;ve spent a lot of time on in the last few months."
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published": "2026-11-30T13:56:10+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "source": "Import AI",
+      "feed_url": "https://jack-clark.net/feed/",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "published": "2026-11-30T13:31:36+00:00",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built [&#8230;]"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "published": "2026-11-30T13:00:00+00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published": "2026-11-30T11:16:32+00:00",
+      "summary": ""
+    },
     {
       "title": "AI learns from us. How can we learn from AI?",
       "source": "Artificial intelligence – MIT Technology Review",
@@ -11,6 +171,30 @@
       "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
       "published": "2026-11-30T10:00:00+00:00",
       "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    },
+    {
+      "title": "People must remain in control of the future",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
     },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
