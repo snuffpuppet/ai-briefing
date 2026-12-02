@@ -1,9 +1,81 @@
 {
-  "generated_at": "2026-12-01T17:15:03.709663+00:00",
+  "generated_at": "2026-12-02T14:53:11.468848+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 34,
+  "item_count": 21,
   "items": [
+    {
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "source": "The Berkeley Artificial Intelligence Research Blog",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "published": "2026-12-02T01:00:00-08:00",
+      "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other.\n\n\n\nPaper &middot;\nLeaderboard &middot;\nCode &middot;\nRuns on Hugging Face &middot;\nBlog correspondence: lihanc@berkeley.edu\n\n\n\n\nFrontierCS 2: 48 tasks in 13 domains, each built from a published paper.\n\n\nTL;DR FrontierCS 2 is a ben"
+    },
+    {
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "published": "2026-12-02T00:02:51+00:00",
+      "summary": "December 1, 2026 — Amazon, the open frontier lab?"
+    },
+    {
+      "title": "Human-in-the-loop is not enough: Securing AI-native systems",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Human-in-the-loop is not enough: Securing AI-native systems"
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "published": "2026-12-01T23:59:01+00:00",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1)\nMy open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.\n \n\nToday's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "published": "2026-12-01T23:08:10+00:00",
+      "summary": "Release: datasette 1.0a46\n        The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\nAlso in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez:\n\n    \n    \n        Tags: datasette"
+    },
+    {
+      "title": "ty 1.0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "published": "2026-12-01T21:53:09+00:00",
+      "summary": "ty 1.0\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\n\nty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage.\n\nIt has built-in support for Django provided the django-types package is also installed.\n\n    Via Hacker News\n\n\n    Tags: django, python, openai, astral, t"
+    },
+    {
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "published": "2026-12-01T20:48:54+00:00",
+      "summary": "AT Protocol: The Spaces Public Beta is Now Live\nHuge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data:\n\nSpaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public"
+    },
+    {
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "published": "2026-12-01T20:18:12+00:00",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an..."
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "published": "2026-12-01T19:17:08+00:00",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
+    },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "source": "Google DeepMind News",
@@ -26,7 +98,7 @@
       "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
       "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
       "published": "2026-12-01T16:30:02+00:00",
-      "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.Unlike traditional software whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can"
+      "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.Unlike traditional software, whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their outp"
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -99,182 +171,6 @@
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "published": "2026-12-01T10:25:16+00:00",
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;"
-    },
-    {
-      "title": "The PM’s second brain: How to cut through the AI noise and lead with context",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context",
-      "published": "2026-12-01T00:00:00+00:00",
-      "summary": "The PM’s second brain: How to cut through the AI noise and lead with context"
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "published": "2026-11-30T22:19:21+00:00",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\""
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published": "2026-11-30T22:15:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "published": "2026-11-30T22:07:30+00:00",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain."
-    },
-    {
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "published": "2026-11-30T22:02:40+00:00",
-      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree."
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "published": "2026-11-30T20:13:36+00:00",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
-    },
-    {
-      "title": "Week Progress",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "published": "2026-11-30T19:57:27+00:00",
-      "summary": "Tool: Week Progress\n        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.\n\n    \n    \n        Tags: anthropic, tools"
-    },
-    {
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-      "published": "2026-11-30T18:51:36+00:00",
-      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky..."
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "published": "2026-11-30T18:19:07+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "published": "2026-11-30T17:22:08+00:00",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
-    },
-    {
-      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "source": "Netflix TechBlog - Medium",
-      "feed_url": "https://netflixtechblog.com/feed",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-      "published": "2026-11-30T17:01:05+00:00",
-      "summary": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finishi"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "published": "2026-11-30T16:40:30+00:00",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published": "2026-11-30T15:10:01+00:00",
-      "summary": ""
-    },
-    {
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/canva/",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs."
-    },
-    {
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "published": "2026-11-30T14:40:03+00:00",
-      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
-    },
-    {
-      "title": "My recent talks on the state of post-training & open models",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "published": "2026-11-30T14:15:28+00:00",
-      "summary": "Some things I&#8217;ve spent a lot of time on in the last few months."
-    },
-    {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "published": "2026-11-30T13:56:10+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "source": "Import AI",
-      "feed_url": "https://jack-clark.net/feed/",
-      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-      "published": "2026-11-30T13:31:36+00:00",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built [&#8230;]"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published": "2026-11-30T11:16:32+00:00",
-      "summary": ""
-    },
-    {
-      "title": "AI learns from us. How can we learn from AI?",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "published": "2026-11-30T10:00:00+00:00",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
     }
   ]
 }
