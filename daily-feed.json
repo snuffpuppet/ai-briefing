@@ -1,9 +1,73 @@
 {
-  "generated_at": "2026-12-03T17:00:27.599054+00:00",
+  "generated_at": "2026-12-04T09:28:11.162280+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 20,
+  "item_count": 22,
   "items": [
+    {
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "published": "2026-12-04T04:47:10+00:00",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers."
+    },
+    {
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "published": "2026-12-04T04:16:07+00:00",
+      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "published": "2026-12-03T23:59:21+00:00",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3)\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.\n \n\nIn this video I used this uvx command to launch Datasette withou"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "published": "2026-12-03T21:38:30+00:00",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "published": "2026-12-03T19:04:57+00:00",
+      "summary": "Release: datasette-graphql 3.1a0\n        The most notable features in this release for the Datasette GraphQL API endpoint plugin:\n\nGraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97\nUpgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106\nGraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106\nNow req"
+    },
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "published": "2026-12-03T18:39:06+00:00",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+    },
+    {
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "source": "The Pragmatic Engineer",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "published": "2026-12-03T17:20:57+00:00",
+      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more"
+    },
     {
       "title": "AI Safety Has a Lot to Learn From Aviation",
       "source": "IEEE Spectrum",
@@ -19,6 +83,14 @@
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "published": "2026-12-03T15:55:32+00:00",
       "summary": ""
+    },
+    {
+      "title": "AI #197: Beware the Handover",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+      "published": "2026-12-03T15:29:32+00:00",
+      "summary": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind."
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -43,6 +115,22 @@
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "published": "2026-12-03T14:00:00+00:00",
       "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;"
+    },
+    {
+      "title": "How we measure alignment",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03T12:00:00+00:00",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
     },
     {
       "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -77,92 +165,20 @@
       "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the..."
     },
     {
+      "title": "Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/articles/judgment-checkpoints",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "Experts struggle to explain their judgment, but they reliably spot a flawed draft. Putting a human checkpoint where an AI skill goes wrong turns each correction into a written rule, and shows you when the checkpoint can be retired."
+    },
+    {
       "title": "Datasette Charts: Datasette Advent Day 2",
       "source": "Simon Willison's Weblog",
       "feed_url": "https://simonwillison.net/atom/everything/",
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
       "published": "2026-12-02T23:59:03+00:00",
       "summary": "Datasette Charts: Datasette Advent Day 2\nDatasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.\n \n\n\n    Tags: visualization, youtube, datasette, datasette-charts"
-    },
-    {
-      "title": "datasette 1.0a47",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "published": "2026-12-02T20:09:05+00:00",
-      "summary": "Release: datasette 1.0a47\n        Several neat new features in today's Datasette alpha:\n\nIncoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.\nYou can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.\nOn desktop, table columns can be dragged relative to each other, rather than having to"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-    },
-    {
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "published": "2026-12-02T19:56:47+00:00",
-      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects."
-    },
-    {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "published": "2026-12-02T19:21:36+00:00",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment."
-    },
-    {
-      "title": "How Ramp builds with AI",
-      "source": "The Pragmatic Engineer",
-      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-      "published": "2026-12-02T16:56:36+00:00",
-      "summary": "Ramp&#8217;s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
-    },
-    {
-      "title": "The Proof That Shook Mathematics",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/riemann-ai-proof",
-      "published": "2026-12-02T16:00:01+00:00",
-      "summary": "On 20 November, Anthropic mathematician Levent Alpöge announced that he and Anthropic AI Claude had proven the Riemann hypothesis: one of the most important open problems in mathematics. What followed was a mad rush to post a competing entirely human-written proof, and a coffee- and compute-fueled effort from the community to verify or not the mathematics of both. Those 48 hours will go down as “one of the most dramatic events in the history of mathematics,” says Carnegie Mellon University’s Jer"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "published": "2026-12-02T15:06:47+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-    },
-    {
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "source": "The Berkeley Artificial Intelligence Research Blog",
-      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-      "published": "2026-12-02T01:00:00-08:00",
-      "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other.\n\n\n\nPaper &middot;\nLeaderboard &middot;\nCode &middot;\nRuns on Hugging Face &middot;\nBlog correspondence: lihanc@berkeley.edu\n\n\n\n\nFrontierCS 2: 48 tasks in 13 domains, each built from a published paper.\n\n\nTL;DR FrontierCS 2 is a ben"
     }
   ]
 }
