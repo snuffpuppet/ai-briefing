@@ -1,9 +1,65 @@
 {
-  "generated_at": "2026-12-04T18:42:24.967555+00:00",
+  "generated_at": "2026-12-05T01:31:22.994721+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 22,
+  "item_count": 28,
   "items": [
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "published": "2026-12-04T23:54:46+00:00",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\n\n    Tags: python, datasette, datasette-"
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "published": "2026-12-04T23:34:10+00:00",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\nDatasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool."
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published": "2026-12-04T20:37:49+00:00",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+    },
+    {
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "published": "2026-12-04T19:48:56+00:00",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "2026-12-04T19:48:39+00:00",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "source": "Engineering at Meta",
+      "feed_url": "https://engineering.fb.com/feed/",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "published": "2026-12-04T18:56:54+00:00",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...]\nRead More...\nThe post Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Contex"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "published": "2026-12-04T18:48:52+00:00",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\n\nMy October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of"
+    },
     {
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "source": "Latent Space",
@@ -29,12 +85,12 @@
       "summary": ""
     },
     {
-      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "source": "IEEE Spectrum",
       "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "published": "2026-12-04T14:00:01+00:00",
-      "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with"
+      "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its"
     },
     {
       "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
@@ -51,6 +107,14 @@
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
       "published": "2026-12-04T04:16:07+00:00",
       "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -130,7 +194,7 @@
       "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
       "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
       "published": "2026-12-03T16:00:02+00:00",
-      "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language models (LLMs) he was working with to answer prompts using a constrained form of English called ASD-STE100.ASD-STE100 is a version of Simplified Technical English, a specialized language that didn’t originate in an AI lab: It was created to keep air travel safe. It was develop"
+      "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy told large language models (LLMs) to answer prompts using a constrained form of English called ASD-STE100.ASD-STE100 is a version of Simplified Technical English, a specialized language that didn’t originate in an AI lab: It was created to keep air travel safe. It was developed in the 1980s for aircraft"
     },
     {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -163,22 +227,6 @@
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "published": "2026-12-03T14:00:00+00:00",
       "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;"
-    },
-    {
-      "title": "How we measure alignment",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published": "2026-12-03T12:00:00+00:00",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
     }
   ]
 }
