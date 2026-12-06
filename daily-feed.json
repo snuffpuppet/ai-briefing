@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T09:52:29.049394+00:00",
+  "generated_at": "2026-12-06T18:30:38.904037+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 11,
+  "item_count": 7,
   "items": [
     {
-      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "source": "Latent Space",
       "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "published": "2026-12-06T05:37:01+00:00",
-      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ..."
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th..."
     },
     {
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -53,44 +53,12 @@
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
     },
     {
-      "title": "Quoting Lawrence Lessig",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "published": "2026-12-05T06:14:18+00:00",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.\nSo why don’t ordinary people get the same privilege? [...]\nOr at least if we are, as a culture, going to start sha"
-    },
-    {
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "published": "2026-12-05T02:53:58+00:00",
-      "summary": "December 4, 2026 — Is this loss?"
-    },
-    {
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "source": "The Berkeley Artificial Intelligence Research Blog",
       "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
       "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "published": "2026-12-05T01:00:00-08:00",
       "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML.\n\nWe built F"
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "published": "2026-12-04T23:54:46+00:00",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\n\n    Tags: python, datasette, datasette-"
-    },
-    {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "published": "2026-12-04T23:34:10+00:00",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool.\n \n\n\n    Tag"
     }
   ]
 }
