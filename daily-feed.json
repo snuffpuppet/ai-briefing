@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-05T19:03:35.560616+00:00",
+  "generated_at": "2026-12-06T01:28:18.027851+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 18,
+  "item_count": 19,
   "items": [
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "published": "2026-12-05T23:57:34+00:00",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitH"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "published": "2026-12-05T23:12:52+00:00",
+      "summary": "Release: datasette-llm 0.2a0\n        Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the p"
+    },
     {
       "title": "Fragments: December  5",
       "source": "Martin Fowler",
@@ -139,14 +155,6 @@
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "published": "2026-12-04T14:00:01+00:00",
       "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its"
-    },
-    {
-      "title": "BAIR at NeurIPS 2026",
-      "source": "The Berkeley Artificial Intelligence Research Blog",
-      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-      "published": "2026-12-04T01:00:00-08:00",
-      "summary": "-->\n\n\n\n\n\n\n\n\n\n\nThe Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies."
     }
   ]
 }
