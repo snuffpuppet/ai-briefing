@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-07T00:56:24.301086+00:00",
+  "generated_at": "2026-12-07T09:30:07.304700+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 7,
+  "item_count": 6,
   "items": [
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "published": "2026-12-07T05:33:18+00:00",
+      "summary": "LLM UI Smells &amp; How to Avoid Them\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n\nMonospace \"Eyebrows\" &amp; Tactical Furniture - those weird little ALL CAPS s"
+    },
     {
       "title": "The Case for AI Systems Engineering",
       "source": "Latent Space",
@@ -43,22 +51,6 @@
       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
       "published": "2026-12-05T23:12:52+00:00",
       "summary": "Release: datasette-llm 0.2a0\n        Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the p"
-    },
-    {
-      "title": "Fragments: December  5",
-      "source": "Martin Fowler",
-      "feed_url": "https://martinfowler.com/feed.atom",
-      "url": "https://martinfowler.com/fragments/2026-12-05.html",
-      "published": "2026-12-05T20:10:00+05:30",
-      "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell\n\n\n  Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is m"
-    },
-    {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "published": "2026-12-05T18:13:53+00:00",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ"
     }
   ]
 }
