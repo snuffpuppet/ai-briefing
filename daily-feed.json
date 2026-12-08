@@ -1,9 +1,137 @@
 {
-  "generated_at": "2026-12-08T09:47:56.686191+00:00",
+  "generated_at": "2026-12-08T21:44:04.406370+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 23,
+  "item_count": 32,
   "items": [
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published": "2026-12-08T20:06:21+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "published": "2026-12-08T19:53:50+00:00",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "published": "2026-12-08T19:44:47+00:00",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "published": "2026-12-08T19:22:29+00:00",
+      "summary": "NYT wants all Grok models trained on its articles destroyed."
+    },
+    {
+      "title": "Quoting Anthropic",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "published": "2026-12-08T19:17:25+00:00",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n&mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\n\n    Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "published": "2026-12-08T17:53:05+00:00",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "published": "2026-12-08T17:14:00+00:00",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today."
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;"
+    },
+    {
+      "title": "What’s a “software factory” anyway?",
+      "source": "The Pragmatic Engineer",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "published": "2026-12-08T16:59:28+00:00",
+      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?"
+    },
+    {
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/apify/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ..."
+    },
+    {
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/time-travel/",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast."
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "2026-12-08T14:30:39+00:00",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google DeepMind News",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published": "2026-12-08T14:20:38+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+    },
     {
       "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
       "source": "Latent Space",
@@ -35,14 +163,6 @@
       "url": "https://latent.space/p/multiply/",
       "published": "2026-12-07T22:44:03+00:00",
       "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t..."
-    },
-    {
-      "title": "AI Research Into Cryptography Is Paused",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
-      "published": "2026-12-07T22:03:20+00:00",
-      "summary": "We have decided to pause AI research, but only into cryptography."
     },
     {
       "title": "RSI's human factors",
@@ -98,7 +218,7 @@
       "feed_url": "https://netflixtechblog.com/feed",
       "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
       "published": "2026-12-07T17:01:02+00:00",
-      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion.Measuring ad effect"
+      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion.Measuring ad effect"
     },
     {
       "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
@@ -109,28 +229,12 @@
       "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...]\nRead More...\nThe post From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "published": "2026-12-07T16:00:39+00:00",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
-    },
-    {
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "source": "AI - Ars Technica",
       "feed_url": "https://arstechnica.com/ai/feed/",
       "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
       "published": "2026-12-07T14:27:44+00:00",
       "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
-    },
-    {
-      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "source": "Import AI",
-      "feed_url": "https://importai.substack.com/feed",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "published": "2026-12-07T14:02:45+00:00",
-      "summary": "Who decides about the moon?"
     },
     {
       "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
@@ -155,38 +259,6 @@
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "published": "2026-12-07T11:21:08+00:00",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "published": "2026-12-07T07:03:41+00:00",
-      "summary": "Release: datasette-llm 0.3a0\n        \n\nUsers with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14\n\n\nToday's advent calendar video includes a demo of this feature at 4m26s. It looks like this:\n\n    \n    \n        Tags: llm, datasette"
-    },
-    {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "published": "2026-12-07T05:33:18+00:00",
-      "summary": "LLM UI Smells &amp; How to Avoid Them\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n\nMonospace \"Eyebrows\" &amp; Tactical Furniture - those weird little ALL CAPS s"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "The Case for AI Systems Engineering",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/aisys/",
-      "published": "2026-12-06T21:52:58+00:00",
-      "summary": "A systems thinking approach to AI Engineering"
     }
   ]
 }
