@@ -1,9 +1,49 @@
 {
-  "generated_at": "2026-12-11T22:51:15.439687+00:00",
+  "generated_at": "2026-12-12T12:06:29.302109+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 27,
+  "item_count": 12,
   "items": [
+    {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "published": "2026-12-12T04:30:34+00:00",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case."
+    },
+    {
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "published": "2026-12-12T01:57:00+00:00",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them."
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "published": "2026-12-11T23:52:35+00:00",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "published": "2026-12-11T22:30:41+00:00",
+      "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\n\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:\n\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "published": "2026-12-11T21:16:05+00:00",
+      "summary": "Release: datasette-graphql 3.2a0\n        \n\nOptional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\n\n\nDemonstrated in my latest advent video.\n    \n    \n        Tags: datasette, graphql"
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "source": "OpenAI News",
@@ -59,166 +99,6 @@
       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "published": "2026-12-11T08:30:19+00:00",
       "summary": "Unpatched critical vulnerabilities in orjson\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\nYou should also check that none of the software or libraries you use depend on orjson. According to"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "X-Act Relevant Search: A tool for understanding technical maturity",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/technology-strategy/x-act-relevant-search-a-tool-for-understanding-technical-maturity",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": "X-Act Relevant Search: A tool for understanding technical maturity"
-    },
-    {
-      "title": "From calling tools to writing scripts: MCP Code Mode over an SDK",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": "From calling tools to writing scripts: MCP Code Mode over an SDK"
-    },
-    {
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "published": "2026-12-10T23:29:13+00:00",
-      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\nI added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation.\n \n\n\n    Tags: sche"
-    },
-    {
-      "title": "sqlite-utils 4.3",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "published": "2026-12-10T23:17:18+00:00",
-      "summary": "Release: sqlite-utils 4.3\n        As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:\nsqlite-utils create-table creatures.db \\\n  creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n  creatures weight float --record\n\n-R is short for --record - in both cases it means that instead of applying the specif"
-    },
-    {
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/lovable/",
-      "published": "2026-12-10T21:51:50+00:00",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
-    },
-    {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "published": "2026-12-10T19:48:22+00:00",
-      "summary": "Panos Panay hints at smart glasses and various form factors."
-    },
-    {
-      "title": "The Open Data Behind Nemotron Models",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "published": "2026-12-10T19:15:09+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-      "source": "Engineering at Meta",
-      "feed_url": "https://engineering.fb.com/feed/",
-      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-      "published": "2026-12-10T18:00:32+00:00",
-      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...]\nRead More...\nThe post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta."
-    },
-    {
-      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-      "source": "The Pragmatic Engineer",
-      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
-      "published": "2026-12-10T17:36:16+00:00",
-      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more"
-    },
-    {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "published": "2026-12-10T17:25:57+00:00",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook."
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "source": "Google DeepMind News",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "published": "2026-12-10T17:06:40+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "published": "2026-12-10T15:05:52+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Investing in San Francisco",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published": "2026-12-10T15:00:00+00:00",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-    },
-    {
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/decision-models-security/",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "source": "Google DeepMind News",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published": "2026-12-10T13:59:25+00:00",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "published": "2026-12-10T12:00:00+00:00",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
     }
   ]
 }
