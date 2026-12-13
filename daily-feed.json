@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-12T12:06:29.302109+00:00",
+  "generated_at": "2026-12-13T05:01:17.151487+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 12,
   "items": [
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "published": "2026-12-12T23:54:53+00:00",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full document"
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "published": "2026-12-12T23:35:39+00:00",
+      "summary": "Release: datasette-auth-atproto 0.1\n        A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is"
+    },
+    {
+      "title": "Alignment: Fake It Until You Make It",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+      "published": "2026-12-12T17:30:39+00:00",
+      "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors."
+    },
+    {
+      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+      "published": "2026-12-12T14:00:01+00:00",
+      "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another.Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal to"
+    },
     {
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "source": "Latent Space",
@@ -61,44 +93,12 @@
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;"
     },
     {
-      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-      "source": "Netflix TechBlog - Medium",
-      "feed_url": "https://netflixtechblog.com/feed",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-      "published": "2026-12-11T17:01:03+00:00",
-      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple. As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java imp"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "source": "Google DeepMind News",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published": "2026-12-11T14:59:34+00:00",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "title": "Advice for new people in ML",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-      "published": "2026-12-11T14:29:50+00:00",
-      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026."
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "published": "2026-12-11T13:06:01+00:00",
-      "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touc"
-    },
-    {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "published": "2026-12-11T08:30:19+00:00",
-      "summary": "Unpatched critical vulnerabilities in orjson\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\nYou should also check that none of the software or libraries you use depend on orjson. According to"
+      "title": "Pivots, Warnings and Revealed Preferences",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+      "published": "2026-12-11T17:23:03+00:00",
+      "summary": "The warnings are not getting less ominous, or less timely."
     }
   ]
 }
