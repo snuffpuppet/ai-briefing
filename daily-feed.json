@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-16T22:53:21.858911+00:00",
+  "generated_at": "2026-12-17T02:59:38.962480+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 41,
+  "item_count": 39,
   "items": [
+    {
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/dyno/",
+      "published": "2026-12-17T02:22:56+00:00",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept..."
+    },
+    {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "source": "Engineering at Meta",
+      "feed_url": "https://engineering.fb.com/feed/",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "published": "2026-12-17T00:30:37+00:00",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post [...]\nRead More...\nThe post A Framework for Anonymizing Unstructured Data appeared first on Engineering at Meta."
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "published": "2026-12-16T23:54:15+00:00",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16)\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.\n \n\n\n    Tags: youtube, datasette, enrichments, datasette-agent"
+    },
     {
       "title": "xkcd 3338: Internet Friends",
       "source": "Simon Willison's Weblog",
@@ -107,14 +131,6 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "published": "2026-12-16T12:15:53+00:00",
       "summary": "Kansas man fighting Airbnb faces sanctions over his AI use."
-    },
-    {
-      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-      "published": "2026-12-16T12:07:11+00:00",
-      "summary": "Dario Amodei and his co-founders are having a moment in the spotlight."
     },
     {
       "title": "datasette 1.0a49",
@@ -299,38 +315,6 @@
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "published": "2026-12-15T15:13:08+00:00",
       "summary": ""
-    },
-    {
-      "title": "Almost Everybody Likes Astra 6.3",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
-      "published": "2026-12-15T13:54:39+00:00",
-      "summary": "To the extent that OpenAI was ever gone, OpenAI is back."
-    },
-    {
-      "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
-      "published": "2026-12-15T13:00:01+00:00",
-      "summary": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association, a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone.Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says Thomas Kenny, a senior"
-    },
-    {
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "published": "2026-12-15T12:02:51+00:00",
-      "summary": "+ a constant acceleration in local model adoption across 2026."
-    },
-    {
-      "title": "Fragments: December 15",
-      "source": "Martin Fowler",
-      "feed_url": "https://martinfowler.com/feed.atom",
-      "url": "https://martinfowler.com/fragments/2026-12-15.html",
-      "published": "2026-12-15T09:29:00-05:00",
-      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat \nevent, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held u"
     }
   ]
 }
