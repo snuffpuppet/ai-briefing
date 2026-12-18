@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-17T20:56:31.640947+00:00",
+  "generated_at": "2026-12-18T00:14:49.181396+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 33,
+  "item_count": 40,
   "items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published": "2026-12-17T22:51:03+00:00",
+      "summary": ""
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "published": "2026-12-17T22:32:19+00:00",
+      "summary": "Tool: UK mountains in the Grand Canyon\n        When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first.\n\n    \n    Download the video (MP4)\n  \n    \n    \n        Tags: gpt, vibe-c"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "published": "2026-12-17T21:45:45+00:00",
+      "summary": "OpenAI canceled plans to unveil the gadget this year."
+    },
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "published": "2026-12-17T21:14:21+00:00",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\nToday's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper.\n \n\nThis is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table"
+    },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "source": "Hugging Face - Blog",
@@ -117,6 +149,22 @@
       "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept..."
     },
     {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "published": "2026-12-17T01:02:01+00:00",
+      "summary": "Release: datasette-enrichments-re2 0.2a0\n        Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library.\nThis version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite.\n\n    \n    \n        Tags: regular-expressions, enrichments, pyodide, datasette, d"
+    },
+    {
+      "title": "re2-pyodide v1.1.20261208",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "published": "2026-12-17T00:42:42+00:00",
+      "summary": "Release: re2-pyodide v1.1.20261208\n        Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.\nIt's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.\nI shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one"
+    },
+    {
       "title": "A Framework for Anonymizing Unstructured Data",
       "source": "Engineering at Meta",
       "feed_url": "https://engineering.fb.com/feed/",
@@ -155,6 +203,14 @@
       "url": "https://www.thoughtworks.com/insights/blog/data-strategy/what-is-data-poisoning",
       "published": "2026-12-17T00:00:00+00:00",
       "summary": "What is data poisoning? How attackers manipulate AI systems"
+    },
+    {
+      "title": "Spec-driven development with AWS: Turning AI coming speed into business value",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/spec-driven-development-with-aws--turning-ai-coming-speed-into-b",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Spec-driven development with AWS: Turning AI coming speed into business value"
     },
     {
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
