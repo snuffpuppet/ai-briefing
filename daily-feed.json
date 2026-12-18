@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-18T18:38:16.163687+00:00",
+  "generated_at": "2026-12-18T22:37:40.149395+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 32,
+  "item_count": 31,
   "items": [
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published": "2026-12-18T21:31:00+00:00",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.\n\nYou can try them out directly in Datasette Lite in your browser.\n \n\n\n    Tags: open-data, youtube, d"
+    },
     {
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "source": "AI - Ars Technica",
@@ -43,6 +59,14 @@
       "url": "https://latent.space/p/atlassian/",
       "published": "2026-12-18T15:00:00+00:00",
       "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
     },
     {
       "title": "Quoting Hang Xu",
@@ -213,14 +237,6 @@
       "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it.Since then, prominent AI researchers and industry leaders have continued to warn that the technology is advancing too quickly. But there has been little agreement on how to make a pause stick. Now, a group of more than two dozen researchers has proposed a"
     },
     {
-      "title": "AI #199: Lighting a Fire",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
-      "published": "2026-12-17T13:57:00+00:00",
-      "summary": "The pace of AI developments continues to accelerate."
-    },
-    {
       "title": "Open models had a moment this year: Here's what you need to know about them.",
       "source": "AI - Ars Technica",
       "feed_url": "https://arstechnica.com/ai/feed/",
@@ -229,36 +245,12 @@
       "summary": "Experts explain why open models don’t work quite like open source software."
     },
     {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "published": "2026-12-17T09:40:09+00:00",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;"
-    },
-    {
       "title": "Owning the story and outsourcing visuals to AI",
       "source": "Martin Fowler",
       "feed_url": "https://martinfowler.com/feed.atom",
       "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
       "published": "2026-12-17T09:36:00-05:00",
       "summary": "AI can generate your slides and videos, but it does best after you've\n      nailed your narrative. Writing your narrative as a speech or script gives\n      AI a tight specification to design against &#x2014; the same way a voiceover or\n      piece-to-camera constrains AI-generated motion graphics. One-shotting the\n      whole process without that discipline produces generic, wordy slides and\n      plausible-sounding slop. Sumeet Gayathri Moghe urges us\n      to own the narrative, and let AI ha"
-    },
-    {
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "published": "2026-12-17T08:45:17+00:00",
-      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "source": "Hamel's Blog",
-      "feed_url": "https://hamel.dev/index.xml",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Background\nOver the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published:\n\n\n\nClick image to enlarge.\n\n\nThe above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights.1 We’ve seen endless takes on social media proclaiming one model as t"
     }
   ]
 }
