@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-18T22:37:40.149395+00:00",
+  "generated_at": "2026-12-19T01:53:32.161629+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 31,
+  "item_count": 39,
   "items": [
+    {
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "published": "2026-12-18T22:36:35+00:00",
+      "summary": "The attorneys general have a point."
+    },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "source": "AI - Ars Technica",
@@ -18,7 +26,23 @@
       "feed_url": "https://simonwillison.net/atom/everything/",
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "published": "2026-12-18T21:31:00+00:00",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.\n\nYou can try them out directly in Datasette Lite in your browser.\n \n\n\n    Tags: open-data, youtube, d"
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.\n\nYou can try them out directly in Datasette Lite in your browser.\n \n\n\n    Tags: open-data, youtube,"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "published": "2026-12-18T19:58:31+00:00",
+      "summary": "Release: datasette-import-from-url 0.1a1\n        The other of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "published": "2026-12-18T19:54:46+00:00",
+      "summary": "Release: datasette-open-data-search 0.1a0\n        One of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette"
     },
     {
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -37,6 +61,14 @@
       "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
     },
     {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "published": "2026-12-18T17:30:39+00:00",
+      "summary": "Release: ijson-pyodide 3.6.0.post1\n        See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.toml like this:\ndependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n\nNow that Datasette plugins work in Datasette Lite I keep finding dependencies like this that"
+    },
+    {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "source": "AI - Ars Technica",
       "feed_url": "https://arstechnica.com/ai/feed/",
@@ -51,6 +83,14 @@
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "published": "2026-12-18T16:33:45+00:00",
       "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published": "2026-12-18T15:33:37+00:00",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\nuvx --with datasette-unsafe-root-for-all datasette\n\n    \n    \n        Tags: datasette, uv"
     },
     {
       "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
@@ -125,12 +165,36 @@
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ"
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
       "title": "Market beyond your means",
       "source": "OpenAI News",
       "feed_url": "https://openai.com/blog/rss.xml",
       "url": "https://openai.com/index/market-beyond-your-means",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -237,12 +301,12 @@
       "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it.Since then, prominent AI researchers and industry leaders have continued to warn that the technology is advancing too quickly. But there has been little agreement on how to make a pause stick. Now, a group of more than two dozen researchers has proposed a"
     },
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "published": "2026-12-17T12:00:05+00:00",
-      "summary": "Experts explain why open models don’t work quite like open source software."
+      "title": "AI #199: Lighting a Fire",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+      "published": "2026-12-17T13:57:00+00:00",
+      "summary": "The pace of AI developments continues to accelerate."
     },
     {
       "title": "Owning the story and outsourcing visuals to AI",
