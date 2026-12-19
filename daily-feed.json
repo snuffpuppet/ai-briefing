@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-19T13:50:37.955654+00:00",
+  "generated_at": "2026-12-19T18:05:05.437635+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 20,
+  "item_count": 22,
   "items": [
+    {
+      "title": "Trying to Avoid RSI and Misalignment",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "published": "2026-12-19T15:49:08+00:00",
+      "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;"
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects AI",
+      "feed_url": "https://www.interconnects.ai/feed",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "published": "2026-12-19T14:24:43+00:00",
+      "summary": "Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "published": "2026-12-19T14:00:01+00:00",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the w"
+    },
     {
       "title": "Generative Recommendation at Netflix with Semantic IDs",
       "source": "Netflix TechBlog - Medium",
@@ -19,6 +43,14 @@
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
       "published": "2026-12-19T06:17:33+00:00",
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
+    },
+    {
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "published": "2026-12-18T22:36:35+00:00",
+      "summary": "The attorneys general have a point."
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -147,22 +179,6 @@
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "published": "2026-12-18T07:10:13+00:00",
       "summary": "Release: llm-openai-via-codex 0.1a1\n        I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\n    \n    \n        Tags: openai, llm"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "published": "2026-12-18T05:00:13+00:00",
-      "summary": ""
-    },
-    {
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
-      "published": "2026-12-18T03:39:31+00:00",
-      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7."
     }
   ]
 }
