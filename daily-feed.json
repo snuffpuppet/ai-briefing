@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-20T16:49:04.485154+00:00",
+  "generated_at": "2026-12-20T20:26:44.680510+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 6,
   "items": [
+    {
+      "title": "Remediation as a service: turning security findings into changes teams can ship",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
+      "published": "2026-12-20T00:00:00+00:00",
+      "summary": "Remediation as a service: turning security findings into changes teams can ship"
+    },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "source": "Simon Willison's Weblog",
@@ -43,14 +51,6 @@
       "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
       "published": "2026-12-19T11:16:31+00:00",
       "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish RastogiA newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes finding the right audience harder. At Netflix, we are exploring how a large language model (LLM) can recom"
-    },
-    {
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "published": "2026-12-19T06:17:33+00:00",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
     }
   ]
 }
