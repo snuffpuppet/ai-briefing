@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-19T21:52:33.200163+00:00",
+  "generated_at": "2026-12-20T00:27:23.750148+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 16,
+  "item_count": 19,
   "items": [
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nI behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n \n\n\n    Tags: youtube, datasette, baked-data"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sou"
+    },
+    {
+      "title": "Trying to Avoid RSI and Misalignment",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "published": "2026-12-19T15:49:08+00:00",
+      "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;"
+    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects AI",
@@ -35,6 +59,14 @@
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
       "published": "2026-12-19T06:17:33+00:00",
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
+    },
+    {
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "published": "2026-12-18T22:36:35+00:00",
+      "summary": "The attorneys general have a point."
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -123,14 +155,6 @@
       "url": "https://latent.space/p/atlassian/",
       "published": "2026-12-18T15:00:00+00:00",
       "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
     }
   ]
 }
