@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T00:27:23.750148+00:00",
+  "generated_at": "2026-12-20T05:53:34.928462+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 19,
+  "item_count": 12,
   "items": [
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -10,7 +10,7 @@
       "feed_url": "https://simonwillison.net/atom/everything/",
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "published": "2026-12-19T23:56:01+00:00",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nI behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n \n\n\n    Tags: youtube, datasette, baked-data"
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n \n\n\n    Tags: youtube, datasette, baked-data"
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -19,14 +19,6 @@
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "published": "2026-12-19T21:53:24+00:00",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sou"
-    },
-    {
-      "title": "Trying to Avoid RSI and Misalignment",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "published": "2026-12-19T15:49:08+00:00",
-      "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;"
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -59,14 +51,6 @@
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
       "published": "2026-12-19T06:17:33+00:00",
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
-    },
-    {
-      "title": "State Attorneys General Sue to Halt AI R&D",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-      "published": "2026-12-18T22:36:35+00:00",
-      "summary": "The attorneys general have a point."
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -115,46 +99,6 @@
       "url": "https://latent.space/p/databricks-unity-ontology/",
       "published": "2026-12-18T17:59:00+00:00",
       "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "published": "2026-12-18T17:30:39+00:00",
-      "summary": "Release: ijson-pyodide 3.6.0.post1\n        See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.toml like this:\ndependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n\nNow that Datasette plugins work in Datasette Lite I keep finding dependencies like this that"
-    },
-    {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "published": "2026-12-18T17:00:22+00:00",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
-    },
-    {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "published": "2026-12-18T16:33:45+00:00",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens."
-    },
-    {
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "published": "2026-12-18T15:33:37+00:00",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\nuvx --with datasette-unsafe-root-for-all datasette\n\n    \n    \n        Tags: datasette, uv"
-    },
-    {
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/atlassian/",
-      "published": "2026-12-18T15:00:00+00:00",
-      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
     }
   ]
 }
