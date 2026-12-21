@@ -1,9 +1,89 @@
 {
-  "generated_at": "2026-12-21T16:37:09.917683+00:00",
+  "generated_at": "2026-12-21T23:26:45.969466+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 7,
+  "item_count": 21,
   "items": [
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "published": "2026-12-21T21:44:38+00:00",
+      "summary": "Developers are turning free data export into shareable cards."
+    },
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "published": "2026-12-21T21:08:03+00:00",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "published": "2026-12-21T20:29:59+00:00",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "published": "2026-12-21T20:27:51+00:00",
+      "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.\nYou can preview it in your browser using Datasette Lite.\n \n\n\n    Tags: youtube, datasette, datasette-lite"
+    },
+    {
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "published": "2026-12-21T19:58:55+00:00",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "published": "2026-12-21T19:26:41+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;"
+    },
+    {
+      "title": "Building a Real-Time Ads Entity Graph",
+      "source": "Netflix TechBlog - Medium",
+      "feed_url": "https://netflixtechblog.com/feed",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "published": "2026-12-21T18:20:37+00:00",
+      "summary": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own. O"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T18:12:39+00:00",
+      "summary": ""
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face - Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T17:08:49+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "source": "Engineering at Meta",
+      "feed_url": "https://engineering.fb.com/feed/",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "published": "2026-12-21T17:00:08+00:00",
+      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...]\nRead More...\nThe post Accelerating Meta’s Migration to Post-Quantum Cryptography appeared first on Engineering at Meta."
+    },
     {
       "title": "The Top 6 Tech Policy Stories of 2026",
       "source": "IEEE Spectrum",
@@ -21,12 +101,36 @@
       "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y..."
     },
     {
+      "title": "Fragments: December 21",
+      "source": "Martin Fowler",
+      "feed_url": "https://martinfowler.com/feed.atom",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "published": "2026-12-21T15:38:00-05:00",
+      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh.\n\nIn one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to"
+    },
+    {
       "title": "Introducing OpenAI Voyager",
       "source": "OpenAI News",
       "feed_url": "https://openai.com/blog/rss.xml",
       "url": "https://openai.com/index/voyager",
       "published": "2026-12-21T14:00:00+00:00",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "source": "The Berkeley Artificial Intelligence Research Blog",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "published": "2026-12-21T13:30:00-08:00",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing, a runtime defense that det"
+    },
+    {
+      "title": "Learning Continually from Inference Compute",
+      "source": "The Berkeley Artificial Intelligence Research Blog",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "published": "2026-12-21T12:54:00-08:00",
+      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodic"
     },
     {
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -51,6 +155,14 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "published": "2026-12-21T05:44:00+00:00",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
     },
     {
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
