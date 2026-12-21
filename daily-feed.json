@@ -1,9 +1,57 @@
 {
-  "generated_at": "2026-12-21T06:51:38.282699+00:00",
+  "generated_at": "2026-12-21T16:37:09.917683+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 4,
+  "item_count": 7,
   "items": [
+    {
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "published": "2026-12-21T16:00:02+00:00",
+      "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms.2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so"
+    },
+    {
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/yc-ai/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y..."
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "title": "The next generation of game development",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
     {
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "source": "Simon Willison's Weblog",
@@ -11,30 +59,6 @@
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "published": "2026-12-20T22:50:17+00:00",
       "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\nThe new D"
-    },
-    {
-      "title": "Remediation as a service: turning security findings into changes teams can ship",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
-      "published": "2026-12-20T00:00:00+00:00",
-      "summary": "Remediation as a service: turning security findings into changes teams can ship"
-    },
-    {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "published": "2026-12-19T23:56:01+00:00",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n \n\n\n    Tags: youtube, datasette, baked-data"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "published": "2026-12-19T21:53:24+00:00",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sou"
     }
   ]
 }
