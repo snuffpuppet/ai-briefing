@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T00:11:19.192521+00:00",
+  "generated_at": "2026-12-21T06:51:38.282699+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 8,
+  "item_count": 4,
   "items": [
     {
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -11,14 +11,6 @@
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "published": "2026-12-20T22:50:17+00:00",
       "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\nThe new D"
-    },
-    {
-      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
-      "published": "2026-12-20T13:49:43+00:00",
-      "summary": "AKA my final answer to Joshua Saxe and ideally an entire class of arguments"
     },
     {
       "title": "Remediation as a service: turning security findings into changes teams can ship",
@@ -43,30 +35,6 @@
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "published": "2026-12-19T21:53:24+00:00",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sou"
-    },
-    {
-      "title": "Trying to Avoid RSI and Misalignment",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "published": "2026-12-19T15:49:08+00:00",
-      "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;"
-    },
-    {
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "published": "2026-12-19T14:24:43+00:00",
-      "summary": "Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "published": "2026-12-19T14:00:01+00:00",
-      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the w"
     }
   ]
 }
