@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-21T23:26:45.969466+00:00",
+  "generated_at": "2026-12-22T05:31:55.342290+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 21,
+  "item_count": 25,
   "items": [
+    {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "published": "2026-12-22T03:18:21+00:00",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
+    },
+    {
+      "title": "Quoting Artificial Analysis",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "published": "2026-12-21T23:59:32+00:00",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n&mdash; Artificial Analysis\n\n    Tags: anthropic, claude, artifici"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "published": "2026-12-21T23:47:39+00:00",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\nThe release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthrop"
+    },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "source": "AI - Ars Technica",
@@ -155,6 +179,14 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "published": "2026-12-21T05:44:00+00:00",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
