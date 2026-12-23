@@ -1,9 +1,49 @@
 {
-  "generated_at": "2026-12-23T08:18:43.239715+00:00",
+  "generated_at": "2026-12-23T16:16:46.871978+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 23,
+  "item_count": 18,
   "items": [
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "published": "2026-12-23T16:01:07+00:00",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+    },
+    {
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "published": "2026-12-23T15:00:00+00:00",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+    },
+    {
+      "title": "The Pragmatic Engineer in 2026",
+      "source": "The Pragmatic Engineer",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "published": "2026-12-23T13:02:41+00:00",
+      "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech"
+    },
+    {
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "published": "2026-12-23T12:17:45+00:00",
+      "summary": "This article is brought to you by The Lee Company.Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights.As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increa"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "published": "2026-12-23T10:29:47+00:00",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm"
+    },
     {
       "title": "[AINews] The $100M market for your company's data",
       "source": "Latent Space",
@@ -11,6 +51,14 @@
       "url": "https://latent.space/p/ainews-openhands-micro1/",
       "published": "2026-12-23T07:44:11+00:00",
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+    },
+    {
+      "title": "Everyone has AI. Nobody can price it",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "Everyone has AI. Nobody can price it"
     },
     {
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -99,94 +147,6 @@
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "published": "2026-12-22T10:00:00+00:00",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;"
-    },
-    {
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "published": "2026-12-22T03:18:21+00:00",
-      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published": "2026-12-22T00:00:00+00:00",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "published": "2026-12-21T23:59:32+00:00",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n&mdash; Artificial Analysis\n\n    Tags: anthropic, claude, artifici"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "published": "2026-12-21T23:47:39+00:00",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\nThe release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthrop"
-    },
-    {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "published": "2026-12-21T21:44:38+00:00",
-      "summary": "Developers are turning free data export into shareable cards."
-    },
-    {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "published": "2026-12-21T21:08:03+00:00",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
-    },
-    {
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "published": "2026-12-21T20:29:59+00:00",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "published": "2026-12-21T20:27:51+00:00",
-      "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.\nYou can preview it in your browser using Datasette Lite.\n \n\n\n    Tags: youtube, datasette, datasette-lite"
-    },
-    {
-      "title": "Fragments: December 21",
-      "source": "Martin Fowler",
-      "feed_url": "https://martinfowler.com/feed.atom",
-      "url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "published": "2026-12-21T15:38:00-05:00",
-      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh.\n\nIn one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to"
-    },
-    {
-      "title": "Hardening Neural Networks for Space",
-      "source": "The Berkeley Artificial Intelligence Research Blog",
-      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "published": "2026-12-21T13:30:00-08:00",
-      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing, a runtime defense that det"
-    },
-    {
-      "title": "Learning Continually from Inference Compute",
-      "source": "The Berkeley Artificial Intelligence Research Blog",
-      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-      "published": "2026-12-21T12:54:00-08:00",
-      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodic"
     }
   ]
 }
