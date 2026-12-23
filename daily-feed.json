@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-22T20:12:01.302515+00:00",
+  "generated_at": "2026-12-23T01:00:54.868326+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 28,
+  "item_count": 30,
   "items": [
+    {
+      "title": "datasette-export-database 0.3a3",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published": "2026-12-22T23:57:20+00:00",
+      "summary": "Release: datasette-export-database 0.3a3\n        \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published": "2026-12-22T23:53:09+00:00",
+      "summary": "Release: llm-anthropic 0.32\n        \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n\n    \n    \n        Tags: llm, anthropic, claude"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "published": "2026-12-22T23:49:26+00:00",
+      "summary": "Release: asgi-gzip 0.4\n        My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n    \n    \n        Tags: starlette, gzip, asgi, pyodide"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "source": "OpenAI News",
@@ -219,14 +243,6 @@
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "published": "2026-12-21T12:54:00-08:00",
       "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodic"
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "published": "2026-12-21T12:00:51+00:00",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
     }
   ]
 }
