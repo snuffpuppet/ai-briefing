@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-23T16:16:46.871978+00:00",
+  "generated_at": "2026-12-23T21:48:38.080415+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 18,
+  "item_count": 23,
   "items": [
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "published": "2026-12-23T18:30:32+00:00",
+      "summary": "Without good prompts, AI writes too many words too quickly."
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "source": "AI - Ars Technica",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "published": "2026-12-23T17:22:03+00:00",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally."
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;"
+    },
     {
       "title": "US AI regulations, from principles to (a lack of) actions",
       "source": "AI - Ars Technica",
@@ -51,6 +83,14 @@
       "url": "https://latent.space/p/ainews-openhands-micro1/",
       "published": "2026-12-23T07:44:11+00:00",
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+    },
+    {
+      "title": "Animating worlds",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
       "title": "Everyone has AI. Nobody can price it",
