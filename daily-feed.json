@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-23T01:00:54.868326+00:00",
+  "generated_at": "2026-12-23T08:18:43.239715+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 30,
+  "item_count": 23,
   "items": [
+    {
+      "title": "[AINews] The $100M market for your company's data",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "published": "2026-12-23T07:44:11+00:00",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "published": "2026-12-22T23:58:27+00:00",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\nThe video features these plugins, all created by Alex:\n\ndatasette-otel-viewer for debugging traces locally\ndatasette-otel-otlp-exporter for sending them to OTLP endpoints\ndatasette-otel-file-exporter"
+    },
     {
       "title": "datasette-export-database 0.3a3",
       "source": "Simon Willison's Weblog",
@@ -149,84 +165,12 @@
       "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.\nYou can preview it in your browser using Datasette Lite.\n \n\n\n    Tags: youtube, datasette, datasette-lite"
     },
     {
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "published": "2026-12-21T19:58:55+00:00",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "published": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;"
-    },
-    {
-      "title": "Building a Real-Time Ads Entity Graph",
-      "source": "Netflix TechBlog - Medium",
-      "feed_url": "https://netflixtechblog.com/feed",
-      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-      "published": "2026-12-21T18:20:37+00:00",
-      "summary": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own. O"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published": "2026-12-21T18:12:39+00:00",
-      "summary": ""
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "source": "Hugging Face - Blog",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published": "2026-12-21T17:08:49+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
-      "source": "Engineering at Meta",
-      "feed_url": "https://engineering.fb.com/feed/",
-      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
-      "published": "2026-12-21T17:00:08+00:00",
-      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...]\nRead More...\nThe post Accelerating Meta’s Migration to Post-Quantum Cryptography appeared first on Engineering at Meta."
-    },
-    {
-      "title": "The Top 6 Tech Policy Stories of 2026",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-      "published": "2026-12-21T16:00:02+00:00",
-      "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms.2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so"
-    },
-    {
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/yc-ai/",
-      "published": "2026-12-21T16:00:00+00:00",
-      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y..."
-    },
-    {
       "title": "Fragments: December 21",
       "source": "Martin Fowler",
       "feed_url": "https://martinfowler.com/feed.atom",
       "url": "https://martinfowler.com/fragments/2026-12-21.html",
       "published": "2026-12-21T15:38:00-05:00",
       "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh.\n\nIn one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/voyager",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
     {
       "title": "Hardening Neural Networks for Space",
