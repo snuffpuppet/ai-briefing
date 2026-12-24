@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-23T21:48:38.080415+00:00",
+  "generated_at": "2026-12-24T02:13:52.007377+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 23,
+  "item_count": 21,
   "items": [
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "published": "2026-12-23T23:55:15+00:00",
+      "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using"
+    },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "source": "AI - Ars Technica",
@@ -93,6 +101,14 @@
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI News",
+      "feed_url": "https://openai.com/blog/rss.xml",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
       "title": "Everyone has AI. Nobody can price it",
       "source": "Thoughtworks Insights",
       "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
@@ -155,38 +171,6 @@
       "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
       "published": "2026-12-22T15:35:03+00:00",
       "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "source": "Google DeepMind News",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "published": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
-    },
-    {
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "published": "2026-12-22T14:00:01+00:00",
-      "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence.In a recurrent neural network"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published": "2026-12-22T10:00:00+00:00",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;"
     }
   ]
 }
