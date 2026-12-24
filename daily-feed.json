@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-24T02:13:52.007377+00:00",
+  "generated_at": "2026-12-24T09:49:36.019542+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 21,
+  "item_count": 20,
   "items": [
+    {
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "published": "2026-12-24T08:09:05+00:00",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+    },
+    {
+      "title": "Expedition debrief: Anthropic partner basecamp",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp",
+      "published": "2026-12-24T00:00:00+00:00",
+      "summary": "Expedition debrief: Anthropic partner basecamp"
+    },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "source": "Simon Willison's Weblog",
@@ -147,30 +163,6 @@
       "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
       "published": "2026-12-22T23:49:26+00:00",
       "summary": "Release: asgi-gzip 0.4\n        My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n    \n    \n        Tags: starlette, gzip, asgi, pyodide"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "source": "AI - Ars Technica",
-      "feed_url": "https://arstechnica.com/ai/feed/",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "published": "2026-12-22T17:20:26+00:00",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
-    },
-    {
-      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
-      "source": "The Pragmatic Engineer",
-      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
-      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
-      "published": "2026-12-22T15:35:03+00:00",
-      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals"
     }
   ]
 }
