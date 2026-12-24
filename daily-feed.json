@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-24T09:49:36.019542+00:00",
+  "generated_at": "2026-12-24T17:00:33.545893+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 20,
+  "item_count": 16,
   "items": [
+    {
+      "title": "AI #200: Inside the OODA Loop",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+      "published": "2026-12-24T13:58:27+00:00",
+      "summary": "Things are even faster and more out of control."
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "Artificial intelligence – MIT Technology Review",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;"
+    },
     {
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "source": "Latent Space",
@@ -27,6 +43,14 @@
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "published": "2026-12-23T23:55:15+00:00",
       "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using"
+    },
+    {
+      "title": "How Not To Torture Minds",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+      "published": "2026-12-23T22:02:59+00:00",
+      "summary": "There are many debates going on about how to approach alignment, in various senses."
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -107,62 +131,6 @@
       "url": "https://latent.space/p/ainews-openhands-micro1/",
       "published": "2026-12-23T07:44:11+00:00",
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
-    },
-    {
-      "title": "Animating worlds",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/animating-worlds",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "source": "OpenAI News",
-      "feed_url": "https://openai.com/blog/rss.xml",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-    },
-    {
-      "title": "Everyone has AI. Nobody can price it",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "Everyone has AI. Nobody can price it"
-    },
-    {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "published": "2026-12-22T23:58:27+00:00",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\nThe video features these plugins, all created by Alex:\n\ndatasette-otel-viewer for debugging traces locally\ndatasette-otel-otlp-exporter for sending them to OTLP endpoints\ndatasette-otel-file-exporter"
-    },
-    {
-      "title": "datasette-export-database 0.3a3",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "published": "2026-12-22T23:57:20+00:00",
-      "summary": "Release: datasette-export-database 0.3a3\n        \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project."
-    },
-    {
-      "title": "llm-anthropic 0.32",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "published": "2026-12-22T23:53:09+00:00",
-      "summary": "Release: llm-anthropic 0.32\n        \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n\n    \n    \n        Tags: llm, anthropic, claude"
-    },
-    {
-      "title": "asgi-gzip 0.4",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "published": "2026-12-22T23:49:26+00:00",
-      "summary": "Release: asgi-gzip 0.4\n        My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n    \n    \n        Tags: starlette, gzip, asgi, pyodide"
     }
   ]
 }
