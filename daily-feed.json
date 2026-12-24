@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T17:00:33.545893+00:00",
+  "generated_at": "2026-12-24T21:58:01.571383+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 16,
+  "item_count": 14,
   "items": [
     {
-      "title": "AI #200: Inside the OODA Loop",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-      "published": "2026-12-24T13:58:27+00:00",
-      "summary": "Things are even faster and more out of control."
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/greptile/",
+      "published": "2026-12-24T19:22:22+00:00",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -43,14 +43,6 @@
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "published": "2026-12-23T23:55:15+00:00",
       "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using"
-    },
-    {
-      "title": "How Not To Torture Minds",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
-      "published": "2026-12-23T22:02:59+00:00",
-      "summary": "There are many debates going on about how to approach alignment, in various senses."
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -123,14 +115,6 @@
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "published": "2026-12-23T10:29:47+00:00",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm"
-    },
-    {
-      "title": "[AINews] The $100M market for your company's data",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "published": "2026-12-23T07:44:11+00:00",
-      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
     }
   ]
 }
