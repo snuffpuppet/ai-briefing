@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T17:02:57.689156+00:00",
+  "generated_at": "2026-12-25T22:28:05.724367+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 8,
+  "item_count": 4,
   "items": [
     {
       "title": "Pelican brass band Christmas carols",
@@ -11,14 +11,6 @@
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "published": "2026-12-25T15:45:33+00:00",
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude"
-    },
-    {
-      "title": "METR at Anthropic: The Control Report",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
-      "published": "2026-12-25T12:57:06+00:00",
-      "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11."
     },
     {
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
@@ -43,30 +35,6 @@
       "url": "https://latent.space/p/greptile/",
       "published": "2026-12-24T19:22:22+00:00",
       "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
-    },
-    {
-      "title": "AI #200: Inside the OODA Loop",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-      "published": "2026-12-24T13:58:27+00:00",
-      "summary": "Things are even faster and more out of control."
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "Artificial intelligence – MIT Technology Review",
-      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;"
-    },
-    {
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "published": "2026-12-24T08:09:05+00:00",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
     }
   ]
 }
