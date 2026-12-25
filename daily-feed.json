@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-25T09:52:45.236232+00:00",
+  "generated_at": "2026-12-25T17:02:57.689156+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 6,
+  "item_count": 8,
   "items": [
+    {
+      "title": "Pelican brass band Christmas carols",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "published": "2026-12-25T15:45:33+00:00",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude"
+    },
+    {
+      "title": "METR at Anthropic: The Control Report",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "published": "2026-12-25T12:57:06+00:00",
+      "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11."
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "published": "2026-12-25T11:31:54+00:00",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n \n\n\n    Tags: youtube, datasette"
+    },
     {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "source": "Simon Willison's Weblog",
@@ -21,6 +45,14 @@
       "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
     },
     {
+      "title": "AI #200: Inside the OODA Loop",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+      "published": "2026-12-24T13:58:27+00:00",
+      "summary": "Things are even faster and more out of control."
+    },
+    {
       "title": "AI is giving people an extreme case of future shock",
       "source": "Artificial intelligence – MIT Technology Review",
       "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
@@ -35,22 +67,6 @@
       "url": "https://latent.space/p/ainews-agent-oversight/",
       "published": "2026-12-24T08:09:05+00:00",
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
-    },
-    {
-      "title": "Expedition debrief: Anthropic partner basecamp",
-      "source": "Thoughtworks Insights",
-      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
-      "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/expedition-debrief-anthropic-partner-basecamp",
-      "published": "2026-12-24T00:00:00+00:00",
-      "summary": "Expedition debrief: Anthropic partner basecamp"
-    },
-    {
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "published": "2026-12-23T23:55:15+00:00",
-      "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using"
     }
   ]
 }
