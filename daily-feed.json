@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-24T21:58:01.571383+00:00",
+  "generated_at": "2026-12-25T02:10:18.402917+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 14,
+  "item_count": 12,
   "items": [
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published": "2026-12-24T22:58:15+00:00",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n \n\n\n    Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia"
+    },
     {
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "source": "Latent Space",
@@ -91,30 +99,6 @@
       "url": "https://latent.space/p/openai-agentic-modes/",
       "published": "2026-12-23T15:00:00+00:00",
       "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
-    },
-    {
-      "title": "The Pragmatic Engineer in 2026",
-      "source": "The Pragmatic Engineer",
-      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
-      "published": "2026-12-23T13:02:41+00:00",
-      "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech"
-    },
-    {
-      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-      "published": "2026-12-23T12:17:45+00:00",
-      "summary": "This article is brought to you by The Lee Company.Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights.As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increa"
-    },
-    {
-      "title": "Quoting Boris Cherny",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "published": "2026-12-23T10:29:47+00:00",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm"
     }
   ]
 }
