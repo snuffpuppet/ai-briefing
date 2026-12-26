@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-26T09:25:34.967449+00:00",
+  "generated_at": "2026-12-26T16:00:19.688048+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 5,
   "items": [
+    {
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "published": "2026-12-26T15:00:02+00:00",
+      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation.Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices"
+    },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
       "source": "Simon Willison's Weblog",
@@ -21,14 +29,6 @@
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude"
     },
     {
-      "title": "METR at Anthropic: The Control Report",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
-      "published": "2026-12-25T12:57:06+00:00",
-      "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11."
-    },
-    {
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "source": "Simon Willison's Weblog",
       "feed_url": "https://simonwillison.net/atom/everything/",
@@ -37,12 +37,12 @@
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n \n\n\n    Tags: youtube, datasette"
     },
     {
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "title": "datasette-sparklines 0.1",
       "source": "Simon Willison's Weblog",
       "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "published": "2026-12-24T22:58:15+00:00",
-      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n \n\n\n    Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia"
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "published": "2026-12-25T08:57:27+00:00",
+      "summary": "Release: datasette-sparklines 0.1\n        The plugin I built while recording this video.\n\n    \n    \n        Tags: datasette"
     }
   ]
 }
