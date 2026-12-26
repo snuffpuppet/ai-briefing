@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-26T02:45:09.569343+00:00",
+  "generated_at": "2026-12-26T09:25:34.967449+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 5,
   "items": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published": "2026-12-26T05:10:47+00:00",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n&mdash; Sholto Douglas, Anthropic, in re"
+    },
     {
       "title": "Pelican brass band Christmas carols",
       "source": "Simon Willison's Weblog",
@@ -35,14 +43,6 @@
       "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "published": "2026-12-24T22:58:15+00:00",
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n \n\n\n    Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia"
-    },
-    {
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/greptile/",
-      "published": "2026-12-24T19:22:22+00:00",
-      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
     }
   ]
 }
