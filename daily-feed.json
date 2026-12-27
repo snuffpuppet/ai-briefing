@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-26T20:02:20.343956+00:00",
+  "generated_at": "2026-12-27T00:21:06.538991+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 5,
+  "item_count": 4,
   "items": [
+    {
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/goodfire-2/",
+      "published": "2026-12-26T23:44:20+00:00",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
+    },
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "source": "IEEE Spectrum",
@@ -27,22 +35,6 @@
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "published": "2026-12-25T15:45:33+00:00",
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude"
-    },
-    {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "published": "2026-12-25T11:31:54+00:00",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n \n\n\n    Tags: youtube, datasette"
-    },
-    {
-      "title": "datasette-sparklines 0.1",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "published": "2026-12-25T08:57:27+00:00",
-      "summary": "Release: datasette-sparklines 0.1\n        The plugin I built while recording this video.\n\n    \n    \n        Tags: datasette"
     }
   ]
 }
