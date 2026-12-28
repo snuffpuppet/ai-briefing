@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T23:28:50.847605+00:00",
+  "generated_at": "2026-12-28T04:46:06.726175+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 6,
+  "item_count": 5,
   "items": [
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -43,14 +43,6 @@
       "url": "https://latent.space/p/goodfire-2/",
       "published": "2026-12-26T23:44:20+00:00",
       "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
-    },
-    {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "published": "2026-12-26T15:00:02+00:00",
-      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation.Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices"
     }
   ]
 }
