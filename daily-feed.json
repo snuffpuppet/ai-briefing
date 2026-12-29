@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T23:38:35.709061+00:00",
+  "generated_at": "2026-12-29T05:54:12.435149+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 8,
+  "item_count": 5,
   "items": [
     {
       "title": "Astryx: Building a Design System With the Community",
@@ -43,30 +43,6 @@
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "published": "2026-12-28T13:00:38+00:00",
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "Google DeepMind News",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "published": "2026-12-27T14:50:31+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "published": "2026-12-27T12:25:25+00:00",
-      "summary": "Publishing Git repos with a static site generator\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    Via Lobste.rs\n\n\n    Tags: git, open-source"
-    },
-    {
-      "title": "Endings and Beginnings",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "published": "2026-12-27T11:54:04+00:00",
-      "summary": "Endings and Beginnings\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\n\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost th"
     }
   ]
 }
