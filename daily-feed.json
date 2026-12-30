@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T02:25:10.693051+00:00",
+  "generated_at": "2026-12-30T10:17:14.963540+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 12,
+  "item_count": 8,
   "items": [
     {
       "title": "Jarvis",
@@ -67,38 +67,6 @@
       "url": "https://latent.space/p/ainews-declaude/",
       "published": "2026-12-29T06:27:20+00:00",
       "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
-    },
-    {
-      "title": "Astryx: Building a Design System With the Community",
-      "source": "Engineering at Meta",
-      "feed_url": "https://engineering.fb.com/feed/",
-      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
-      "published": "2026-12-28T17:00:17+00:00",
-      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...]\nRead More...\nThe post Astryx: Building a Design System With the Community appeared first on Engineering at Meta."
-    },
-    {
-      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
-      "source": "Netflix TechBlog - Medium",
-      "feed_url": "https://netflixtechblog.com/feed",
-      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
-      "published": "2026-12-28T16:47:45+00:00",
-      "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.Dewang Sultania, Harry Singh, Victor Chiapaikeo, Obi-Ike Nwoke, Benjamin KleinEvery title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings. Our team runs the machine learning pipelines"
-    },
-    {
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "published": "2026-12-28T15:00:03+00:00",
-      "summary": "Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir, former vice president of global research operati"
-    },
-    {
-      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ai-media-2026/",
-      "published": "2026-12-28T15:00:00+00:00",
-      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
     }
   ]
 }
