@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-30T10:17:14.963540+00:00",
+  "generated_at": "2026-12-30T18:15:12.650005+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 8,
+  "item_count": 12,
   "items": [
+    {
+      "title": "Creating your own luck in the tech industry with swyx",
+      "source": "The Pragmatic Engineer",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "published": "2026-12-30T16:11:37+00:00",
+      "summary": "Shawn &#8220;swyx&#8221; Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
+    },
+    {
+      "title": "Top Tech 2027",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "published": "2026-12-30T13:51:35+00:00",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless.Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes.Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferatio"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "published": "2026-12-30T12:44:22+00:00",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n&mdash; Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\n\n    Tags: ai-ethics, gemini, google, generative-ai, ai, llms"
+    },
+    {
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "published": "2026-12-30T10:40:07+00:00",
+      "summary": "December 29, 2026 — CFP closes tomorrow!"
+    },
     {
       "title": "Jarvis",
       "source": "Simon Willison's Weblog",
