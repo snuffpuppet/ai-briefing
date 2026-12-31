@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-31T15:58:11.036710+00:00",
+  "generated_at": "2026-12-31T21:45:49.972717+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 8,
+  "item_count": 9,
   "items": [
+    {
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/2026-recap/",
+      "published": "2026-12-31T21:37:40+00:00",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ..."
+    },
     {
       "title": "Here’s to a Year of Innovating Interestingly",
       "source": "IEEE Spectrum",
