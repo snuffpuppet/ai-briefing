@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-31T07:40:46.644409+00:00",
+  "generated_at": "2026-12-31T15:58:11.036710+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 12,
+  "item_count": 8,
   "items": [
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "source": "IEEE Spectrum",
+      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "published": "2026-12-31T14:00:03+00:00",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever.At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a late baby boomer, I’m pretty sure I was the oldest person in the room. I laughed at the jokes, because t"
+    },
     {
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "source": "Latent Space",
@@ -11,6 +19,14 @@
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "published": "2026-12-31T06:33:49+00:00",
       "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
+    },
+    {
+      "title": "Open-weight AI models in software delivery",
+      "source": "Thoughtworks Insights",
+      "feed_url": "https://www.thoughtworks.com/rss/insights.xml",
+      "url": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
+      "published": "2026-12-31T00:00:00+00:00",
+      "summary": "Open-weight AI models in software delivery"
     },
     {
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -51,54 +67,6 @@
       "url": "https://latent.space/p/ainews-gemini-4-breach/",
       "published": "2026-12-30T10:40:07+00:00",
       "summary": "December 29, 2026 — CFP closes tomorrow!"
-    },
-    {
-      "title": "Jarvis",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "published": "2026-12-30T01:28:11+00:00",
-      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.\n\n    Tags: generative-ai, openai, 3d-printing, ai, llms"
-    },
-    {
-      "title": "Quoting Amos Wenger",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "published": "2026-12-30T01:19:23+00:00",
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.\nFor me, it feels like I’ve graduated to a new level of agency.\nI never wanted to be a software engineer, or an artisanal coder.\nAs a kid? I wanted to be an inventor.\n&mdash; Amos Wenger\n\n    Tags: ai-assisted-programming, llms, ai, generative-ai"
-    },
-    {
-      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
-      "published": "2026-12-29T23:09:36+00:00",
-      "summary": "This article is brought to you by Spotfire.Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typical case, followed throughout this article, is an edge-related failure pattern that appears across sev"
-    },
-    {
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/dailygram/",
-      "published": "2026-12-29T21:57:06+00:00",
-      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
-    },
-    {
-      "title": "2026 Interconnects year in review",
-      "source": "Interconnects AI",
-      "feed_url": "https://www.interconnects.ai/feed",
-      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
-      "published": "2026-12-29T21:40:05+00:00",
-      "summary": "Four years writing every week about AI."
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "published": "2026-12-29T20:24:35+00:00",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\n\n\n\n  Project goals\n  Big feature launches\n  Alex Garcia's video contributions\n  Recording and editing the videos\n  Using coding agents to edit video\n  Building the annotated transcripts\n  Recovering a cras"
     }
   ]
 }
