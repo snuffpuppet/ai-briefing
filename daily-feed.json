@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-31T00:18:36.986599+00:00",
+  "generated_at": "2026-12-31T07:40:46.644409+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 12,
   "items": [
+    {
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "published": "2026-12-31T06:33:49+00:00",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
+    },
     {
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
       "source": "Latent Space",
@@ -91,14 +99,6 @@
       "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
       "published": "2026-12-29T20:24:35+00:00",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\n\n\n\n  Project goals\n  Big feature launches\n  Alex Garcia's video contributions\n  Recording and editing the videos\n  Using coding agents to edit video\n  Building the annotated transcripts\n  Recovering a cras"
-    },
-    {
-      "title": "The Top 5 AI Stories of 2026",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/top-ai-news-2026",
-      "published": "2026-12-29T14:00:03+00:00",
-      "summary": "The year’s most popular AI stories in IEEE Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be. On the first count, readers were fascinated by articles about mathematicians and physicists grappling with hard questions about how much of their work to hand off to AI. They also enjoyed a first-person account from a writer who tried to get an AI-generated scientific paper past a journal’s gatekeepers. On the second, read"
     }
   ]
 }
