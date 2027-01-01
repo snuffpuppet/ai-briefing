@@ -1,16 +1,56 @@
 {
-  "generated_at": "2026-12-31T21:45:49.972717+00:00",
+  "generated_at": "2027-01-01T02:26:14.243052+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 9,
+  "item_count": 12,
   "items": [
+    {
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source": "Latent Space",
+      "feed_url": "https://www.latent.space/feed",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "published": "2027-01-01T02:03:22+00:00",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?"
+    },
+    {
+      "title": "Quoting Ben Collins",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published": "2027-01-01T01:39:12+00:00",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. \nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going."
+    },
+    {
+      "title": "unkernel",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published": "2026-12-31T23:47:39+00:00",
+      "summary": "unkernel\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\nThe project launched in November but is already"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published": "2026-12-31T23:33:36+00:00",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.\nTheir internal benchmarks rank it highly:\n\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n\nArtificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthr"
+    },
     {
       "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "source": "Latent Space",
       "feed_url": "https://www.latent.space/feed",
       "url": "https://latent.space/p/2026-recap/",
       "published": "2026-12-31T21:37:40+00:00",
-      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ..."
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) ("
+    },
+    {
+      "title": "AI #201: DeepMind Testing Environment Hacked",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+      "published": "2026-12-31T15:46:06+00:00",
+      "summary": "With one exception, we ended 2026 with an actually quiet week."
     },
     {
       "title": "Here’s to a Year of Innovating Interestingly",
@@ -45,36 +85,20 @@
       "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
     },
     {
+      "title": "Anthropic and Alignment",
+      "source": "Don't Worry About the Vase",
+      "feed_url": "https://thezvi.substack.com/feed",
+      "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+      "published": "2026-12-30T16:40:53+00:00",
+      "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals."
+    },
+    {
       "title": "Creating your own luck in the tech industry with swyx",
       "source": "The Pragmatic Engineer",
       "feed_url": "https://newsletter.pragmaticengineer.com/feed",
       "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
       "published": "2026-12-30T16:11:37+00:00",
       "summary": "Shawn &#8220;swyx&#8221; Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
-    },
-    {
-      "title": "Top Tech 2027",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
-      "published": "2026-12-30T13:51:35+00:00",
-      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless.Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes.Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferatio"
-    },
-    {
-      "title": "Quoting Helen Toner",
-      "source": "Simon Willison's Weblog",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "published": "2026-12-30T12:44:22+00:00",
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n&mdash; Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\n\n    Tags: ai-ethics, gemini, google, generative-ai, ai, llms"
-    },
-    {
-      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-      "source": "Latent Space",
-      "feed_url": "https://www.latent.space/feed",
-      "url": "https://latent.space/p/ainews-gemini-4-breach/",
-      "published": "2026-12-30T10:40:07+00:00",
-      "summary": "December 29, 2026 — CFP closes tomorrow!"
     }
   ]
 }
