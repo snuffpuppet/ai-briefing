@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T02:26:14.243052+00:00",
+  "generated_at": "2027-01-01T10:40:46.749442+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
-  "item_count": 12,
+  "item_count": 9,
   "items": [
     {
       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
@@ -45,14 +45,6 @@
       "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) ("
     },
     {
-      "title": "AI #201: DeepMind Testing Environment Hacked",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
-      "published": "2026-12-31T15:46:06+00:00",
-      "summary": "With one exception, we ended 2026 with an actually quiet week."
-    },
-    {
       "title": "Here’s to a Year of Innovating Interestingly",
       "source": "IEEE Spectrum",
       "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
@@ -83,22 +75,6 @@
       "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "published": "2026-12-30T22:45:31+00:00",
       "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
-    },
-    {
-      "title": "Anthropic and Alignment",
-      "source": "Don't Worry About the Vase",
-      "feed_url": "https://thezvi.substack.com/feed",
-      "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-      "published": "2026-12-30T16:40:53+00:00",
-      "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals."
-    },
-    {
-      "title": "Creating your own luck in the tech industry with swyx",
-      "source": "The Pragmatic Engineer",
-      "feed_url": "https://newsletter.pragmaticengineer.com/feed",
-      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
-      "published": "2026-12-30T16:11:37+00:00",
-      "summary": "Shawn &#8220;swyx&#8221; Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
     }
   ]
 }
