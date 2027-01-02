@@ -1,9 +1,17 @@
 {
-  "generated_at": "2027-01-02T00:27:24.002445+00:00",
+  "generated_at": "2027-01-02T07:29:15.701479+00:00",
   "lookback_hours": 36,
   "feed_count": 20,
   "item_count": 7,
   "items": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "Simon Willison's Weblog",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-01T23:58:18+00:00",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot.\nThis post is my annual attempt"
+    },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "source": "AI - Ars Technica",
@@ -51,14 +59,6 @@
       "url": "https://latent.space/p/2026-recap/",
       "published": "2026-12-31T21:37:40+00:00",
       "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) ("
-    },
-    {
-      "title": "Here’s to a Year of Innovating Interestingly",
-      "source": "IEEE Spectrum",
-      "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-      "url": "https://spectrum.ieee.org/weird-times-in-tech",
-      "published": "2026-12-31T14:00:03+00:00",
-      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever.At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a late baby boomer, I’m pretty sure I was the oldest person in the room. I laughed at the jokes, because t"
     }
   ]
 }
